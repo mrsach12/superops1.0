@@ -1,0 +1,220 @@
+===============================
+Linux Commands for DevOps Cheat Sheet
+===============================
+
+🔧 System Monitoring
+top                – Live CPU/memory usage
+htop               – Enhanced top (if installed)
+free -h            – Human-readable memory stats
+df -h              – Disk space usage
+uptime             – System load and uptime
+
+📁 File & Directory Management
+ls -l              – List files with details
+cd /path/to/dir    – Change directory
+pwd                – Show current directory
+cp file1 file2     – Copy file
+mv file1 file2     – Move/rename file
+rm -rf /path       – Delete files/directories
+find /path -name "*.log"  – Search for files
+
+🔐 Permissions & Users
+chmod 644 file     – Set file permissions
+chown user:group file  – Change ownership
+useradd devops     – Add new user
+passwd devops      – Set user password
+usermod -aG docker devops  – Add user to docker group
+
+🌐 Networking
+ping google.com    – Test connectivity
+curl -I https://site.com  – Check HTTP headers
+wget https://file.com     – Download file
+ss -tuln           – Show listening ports
+
+📦 Package Management
+sudo apt update && sudo apt install nginx  – Debian/Ubuntu
+sudo yum install httpd                     – RHEL/CentOS
+
+🔄 Process & Service Control
+ps aux | grep nginx     – Find process
+kill -9 PID             – Force kill process
+sudo systemctl restart nginx  – Restart service
+
+🐳 Docker Essentials
+docker ps               – List running containers
+docker images           – List images
+docker run -d nginx     – Run container
+docker exec -it ID bash – Enter container shell
+
+🧪 Automation & Scheduling
+crontab -e              – Edit cron jobs
+0 2 * * * /usr/local/bin/backup.sh  – Daily backup at 2 AM
+
+📁 Log Analysis
+tail -f /var/log/syslog     – Live log view
+grep "error" app.log        – Search logs
+awk '{print $1}' access.log | sort | uniq -c  – IP count
+
+🔐 SSH & Remote Access
+ssh user@host              – Connect to remote server
+scp file user@host:/path   – Copy file to remote
+
+🧬 Git Integration
+git clone repo_url
+git pull origin main
+git commit -am "message"
+git push origin main
+
+
+# shedule daily backup
+echo "tar -czf backup.tar.gz /var/www/html" > backup.sh
+chmod +x backup.sh
+crontab -e
+# Add: 0 2 * * * /home/sachin/devops-lab/backup.sh
+
+#monitor server health
+top
+df -h
+tail -f /var/log/nginx/access.log
+
+#Move html to Nginx root file
+sudo mv index.html /var/www/html/
+
+#Install and start Nginix
+sudo apt update && sudo apt install nginx
+sudo systemctl start nginx
+
+#Write html file
+echo "<h1>Hello DevOps</h1>" > index.html
+
+#Create project folder
+mkdir ~/devops-lab && cd ~/devops-lab
+
+#Git integration
+git clone repo_url
+git pull origin main
+git commit -am "message"
+git push origin main
+
+# SSh & remote Access
+ssh user@host              # Connect to remote server
+scp file user@host:/path   # Copy file to remote
+
+#Log analysis
+tail -f /var/log/syslog     # Live log view
+grep "error" app.log        # Search logs
+awk '{print $1}' access.log | sort | uniq -c  # IP count
+
+#Automation & Scheduling
+crontab -e              # Edit cron jobs
+# Example: Run backup daily at 2 AM
+0 2 * * * /usr/local/bin/backup.sh
+
+
+📁 Log Analysis
+tail -f /var/log/syslog     # Live log view
+grep "error" app.log        # Search logs
+awk '{print $1}' access.log | sort | uniq -c  # IP count
+
+
+🔐 SSH & Remote Access
+ssh user@host              # Connect to remote server
+scp file user@host:/path   # Copy file to remote
+
+
+🧬 Git Integration
+git clone repo_url
+git pull origin main
+git commit -am "message"
+git push origin main
+
+
+
+🧪 Practice Lab: DevOps Scenario
+🏗️ Scenario: Deploy a Web App with Monitoring
+- Create a project folder
+mkdir ~/devops-lab && cd ~/devops-lab
+- Write a sample HTML file
+echo "<h1>Hello DevOps</h1>" > index.html
+- Install and start Nginx
+sudo apt update && sudo apt install nginx
+sudo systemctl start nginx
+- Move your HTML file to Nginx root
+sudo mv index.html /var/www/html/
+- Monitor server health
+top
+df -h
+tail -f /var/log/nginx/access.log
+- Schedule a daily backup
+echo "tar -czf backup.tar.gz /var/www/html" > backup.sh
+chmod +x backup.sh
+crontab -e
+# Add: 0 2 * * * /home/sachin/devops-lab/backup.sh
+
+
+===============================
+Linux Commands for DevOps Cheat Sheet
+===============================
+
+🔧 System Monitoring
+top                – Live CPU/memory usage
+htop               – Enhanced top (if installed)
+free -h            – Human-readable memory stats
+df -h              – Disk space usage
+uptime             – System load and uptime
+
+📁 File & Directory Management
+ls -l              – List files with details
+cd /path/to/dir    – Change directory
+pwd                – Show current directory
+cp file1 file2     – Copy file
+mv file1 file2     – Move/rename file
+rm -rf /path       – Delete files/directories
+find /path -name "*.log"  – Search for files
+
+🔐 Permissions & Users
+chmod 644 file     – Set file permissions
+chown user:group file  – Change ownership
+useradd devops     – Add new user
+passwd devops      – Set user password
+usermod -aG docker devops  – Add user to docker group
+
+🌐 Networking
+ping google.com    – Test connectivity
+curl -I https://site.com  – Check HTTP headers
+wget https://file.com     – Download file
+ss -tuln           – Show listening ports
+
+📦 Package Management
+sudo apt update && sudo apt install nginx  – Debian/Ubuntu
+sudo yum install httpd                     – RHEL/CentOS
+
+🔄 Process & Service Control
+ps aux | grep nginx     – Find process
+kill -9 PID             – Force kill process
+sudo systemctl restart nginx  – Restart service
+
+🐳 Docker Essentials
+docker ps               – List running containers
+docker images           – List images
+docker run -d nginx     – Run container
+docker exec -it ID bash – Enter container shell
+
+🧪 Automation & Scheduling
+crontab -e              – Edit cron jobs
+0 2 * * * /usr/local/bin/backup.sh  – Daily backup at 2 AM
+
+📁 Log Analysis
+tail -f /var/log/syslog     – Live log view
+grep "error" app.log        – Search logs
+awk '{print $1}' access.log | sort | uniq -c  – IP count
+
+🔐 SSH & Remote Access
+ssh user@host              – Connect to remote server
+scp file user@host:/path   – Copy file to remote
+
+🧬 Git Integration
+git clone repo_url
+git pull origin main
+git commit -am "message"
+git push origin main
